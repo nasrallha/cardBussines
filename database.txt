@@ -1,0 +1,7 @@
+database name :bussinesCard
+username: root
+password : B4n1^*kv-DXl])H4
+User “infotech_root” was added to the database “infotech_bussinesCard”.
+
+# أنشئ الوصلة الشاملة
+ln -s /home/infotech/businessCard/uploads /home/infotech/public_html/media

@@ -1,0 +1,11 @@
+RewriteEngine On
+RewriteBase /
+
+# 1. استثناء الـ API ومجلد الصور من تحويلات React
+# علامة الـ | تعني "أو"
+RewriteRule ^(api|cards|users)($|/) - [L]
+
+# 2. قواعد React SPA (توجيه باقي الروابط لـ index.html)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.html [L]
