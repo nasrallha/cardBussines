@@ -1,0 +1,37 @@
+.home{
+    background-image: url('../images/homebg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 20px;
+    height: 100vh;
+    text-align: center;
+    text-transform: capitalize;
+    color: #40407a;
+    padding-top: 100px;
+}
+.add_card h3{
+    color:#40407a;
+    text-transform: capitalize;
+    margin: 0 !important;
+}
+.add_card .bussines_card{
+    border-radius: 25px;
+    padding: 20px;
+    margin: 20px auto;
+    background-color: #f5f6fa;
+}
+.ant-form-item .ant-form-item-label >label{
+    text-transform: capitalize;
+    font-size: 18px;
+    font-weight: 500;
+    color:#303952;
+}
+.ant-form-item{
+margin-bottom: 12px !important;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .ant-form-item .ant-form-item-label > label {
+     font-size: 17px !important;
+  }
+}

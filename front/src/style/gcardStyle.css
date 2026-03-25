@@ -1,0 +1,84 @@
+.add_google_card {
+  /* display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px; */
+}
+.add_google_card .link_place_id {
+  display: inline-block;
+  width: 200px;
+  height: 50px;
+  padding: 5px;
+  border-radius: 10px;
+  background-color: #00b894;
+  color: #fff;
+  text-transform: capitalize;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  line-height: 40px;
+  font-size: 20px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: all ease-in-out 0.3s;
+}
+.add_google_card .link_place_id:hover {
+  background-color: #16a085;
+}
+.add_google_card .placid_value .css-dev-only-do-not-override-1cj4ms.ant-input {
+  width: 400px !important;
+}
+.add_google_card .placid_value button {
+  background-color: #70a1ff !important;
+}
+.copy_nfc_url
+  .css-dev-only-do-not-override-1cj4ms.ant-input-outlined.ant-input-disabled {
+  width: 400px !important;
+}
+.add_google_card .copy_nfc_url button {
+  background-color: #218c74 !important;
+}
+
+.add_google_card h3 {
+  color: #40407a;
+  text-transform: capitalize;
+}
+.add_google_card .google_card_form {
+  width: 600px;
+  border-radius: 25px;
+  padding: 20px;
+  margin: 20px auto;
+  background-color: #d1d8e0;
+}
+.ant-form-item .ant-form-item-label > label {
+  text-transform: capitalize;
+  font-size: 18px;
+  font-weight: 500;
+  color: #303952;
+}
+.ant-form-item {
+  margin-bottom: 12px !important;
+}
+.ant-radio-wrapper .ant-radio-inner {
+  width: 25px !important;
+  height: 25px !important;
+  border-color: #40407a !important;
+}
+@media (max-width: 575.98px) {
+  .add_google_card .google_card_form {
+    width: 350px !important;
+  }
+  .copy_nfc_url
+    .css-dev-only-do-not-override-1cj4ms.ant-input-outlined.ant-input-disabled {
+    width: 300px !important;
+  }
+  .placid_value .css-dev-only-do-not-override-1cj4ms.ant-input {
+    width: 300px !important;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .add_google_card .google_card_form {
+    width: 490px !important;
+  }
+}

@@ -1,0 +1,89 @@
+{
+   "NAVBER": {
+      "HOME": "Home",
+      "PCARD": "Bussines Cards",
+      "GCARD": "Google Cards",
+      "ADDCARD": "Add Card",
+      "CARDS":"Crads",
+      "MENUS": "menus",
+      "LOGOUT": "logout"
+   },
+   "BUTTONS": {
+      "ADD": "add",
+      "SAVE": "save",
+      "SHOW": "Show",
+      "SAVECONTACT": "Save contact",
+      "UPLOAD": "upload",
+      "SEARCH":"search",
+      "RESET":"reset",
+      "LOGIN":"login",
+      "YES":"Yes",
+      "CANCEL":"Cancel",
+      "COPYNFCURL":"Copy NFC URL",
+      "GETPLACEID":"Get PlaceId"
+   },
+   "FORM": {
+      "SERIAL": "Serial",
+      "BRANCH": "Branch",
+      "FNAME": "first name",
+      "LNAME": "last name",
+      "ENGNAME": "english name",
+      "ARNAME": "arbaic name",
+      "ENGCOMPANY": "english company name",
+      "COMPANY":"company",
+      "ARCOMPANY": "arabic  company name",
+      "ENGJOB": "english job name",
+      "ARJOB": "arabic job name",
+       "PHONE":"phone",
+      "PHONE1": "phone1",
+      "PHONE2": "phone2",
+      "WHATSAPP": "whatsapp",
+      "ENGDESCRIPTION": "english description",
+      "ARDESCRIPTION": "arabic description",
+      "WEBSITURL": "website url",
+      "GOOGLEMAPURL": "google map url",
+      "TIKTOKURL":"tiktok url",
+      "INSTAGRAMURL":"instagram url",
+      "SNAPCHATURL":"snapChat url",
+      "CATALOGURL":"catalog url",
+      "NFCURL":"nfc url",
+      "EMAIL": "email",
+      "EMPLOYEE": "employee",
+      "CARDDATE": "card date",
+      "IMAGE": "image",
+      "USERNAME":"username",
+      "PASSWORD":"password",
+      "NAME":"name",
+      "COUNT":"count",
+      "PRICE":"price",
+      "PAYMENTTYPE":"payment type"
+   },
+      "HEADING": {
+      "HOMETITLE": "Welcome to our website",
+      "ADDCARDTITLE": "Create a business card ",
+      "ADDGCARDTITLE": "Creating a Google review card",
+      "LOGINTITLE":"Welcome, back in business card application",
+      "WEBSITEBRAND":"smart cards",
+      "SAVECONNECTSUCCESSFULL":"The contact was successfully saved.",
+      "SAVECONNECTFAILED":"The contact was not saved.",
+      "DELETECONFIRM":"Are you sure you want to delete it?"
+   },
+   "PAYMENTTYPE":{
+      "CASH":"cash",
+      "CARD":"card",
+      "TRANSFER":"transfer"
+   },
+   "ALERTS": {
+      "ONLYJPGPNG":"You can only upload images in JPG/PNG format!",
+      "IMAGESIZE2M":"The image size must be less than 2 MB!",
+      "SUCCESS_ADD":"The card was successfully created",
+      "SUCCESS_UPDATE":"The card was successfully updated"
+   },
+   "TABLE": {
+      "ID": "ID",
+      "ALL": "ALL",
+      "ACTION": "action",
+      "TOTALCOUNT":" Total Count",
+      "TOTALAMOUNT":"Total Amount"
+   }
+}

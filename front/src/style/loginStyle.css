@@ -1,0 +1,18 @@
+.login_page {
+    height: 100vh;
+}
+.login_page .ant-form {
+    border: 1px solid #080808;
+    padding:20px;
+    border-radius: 20px;
+    width: 400px;
+}
+.login_page .ant-form-item .ant-form-item-label >label {
+    font-weight: bold !important;
+}
+@media screen and (max-width: 430px) {
+    .login_page .ant-form{
+        width: 350px;
+    }
+}
+

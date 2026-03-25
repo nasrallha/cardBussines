@@ -1,0 +1,114 @@
+.user_card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #ffffff;
+}
+.bussines_card .card_box {
+  position: relative;
+  width: 350px;
+  border-radius: 20px;
+  background-color: #f5f6fa;
+  padding: 10px;
+}
+.bussines_card .card_box .protfolie_icon {
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.bussines_card .card_box .protfolie_icon svg {
+  font-size: 100px;
+  border: 1px solid #10ac84;
+  padding: 10px;
+  border-radius: 50%;
+}
+.bussines_card .card_box .protfolie_icon img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 1px solid #6ab04c;
+  padding: 6px;
+}
+.bussines_card .card_box .name {
+  margin-top: 60px;
+  margin-bottom: 10px;
+}
+.bussines_card .card_box h5 {
+  text-align: center;
+  margin: 0;
+}
+.bussines_card .card_box h3 span {
+  color: #10ac84;
+}
+.bussines_card .card_box p {
+  text-align: center;
+  text-transform: capitalize;
+  font-size: 16px;
+  color: #555;
+  font-family: math;
+  margin: 0;
+  margin-bottom: 5px;
+}
+.bussines_card .card_box ul {
+  margin: 10px 0;
+  list-style-type: none;
+  font-weight: 500;
+  padding: 4px;
+}
+.bussines_card .card_box ul li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+.bussines_card .card_box ul li svg {
+  font-size: 20px;
+  margin-right: 10px;
+}
+.bussines_card .card_box ul li .email,
+.bussines_card .card_box ul li .website {
+  font-size: 16px;
+}
+.bussines_card .card_box button {
+  width: 200px;
+  height: 50px;
+  margin: 3px auto;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 20px;
+  text-transform: capitalize;
+  border-radius: 10px;
+  background-color: #30336b;
+  padding: 5px;
+  color: #fff;
+  border: 0;
+  display: block;
+  cursor: pointer;
+}
+.new_card {
+  padding-top: 30px;
+}
+.new_card .row {
+  --bs-gutter-x: 0 !important;
+  --bs-gutter-y: 0 !important;
+}
+.new_card .card_box {
+  margin: 0 auto;
+}
+.new_card .ant-input-outlined.ant-input-disabled,
+.new_card .ant-input-outlined[disabled] {
+  height: 50px !important;
+  width: 600px;
+  margin: 0 auto;
+}
+@media (max-width: 575.98px) {
+  .new_card .ant-input-outlined.ant-input-disabled,
+  .new_card .ant-input-outlined[disabled] {
+    width: 350px;
+    margin: 0 auto;
+  }
+  button {
+    margin: 0 auto;
+  }
+}

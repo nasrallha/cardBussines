@@ -1,0 +1,89 @@
+{
+   "NAVBER": {
+      "HOME": "الرئيسية",
+      "PCARD": "كارت أعمال",
+      "GCARD": "كارت جوجل",
+      "CARDS": "الكروت",
+      "ADDCARD": "إضافة كارت",
+      "MENUS": "قوائم",
+      "LOGOUT": "تسجيل الخروج"
+   },
+   "BUTTONS": {
+      "ADD": "إضافة",
+      "SAVE": "حفظ",
+      "SHOW": "عرض",
+      "SAVECONTACT": "حفظ جهة الاتصال",
+      "UPLOAD": "تحميل الصورة",
+      "SEARCH": "البحث",
+      "RESET": "تفريغ",
+      "LOGIN": "تسجيل الدخول",
+      "YES": "نعم",
+      "CANCEL": "إلغاء",
+      "COPYNFCURL":"نسخ رابط NFC",
+       "GETPLACEID":"جلب معرف المكان"
+   },
+   "FORM": {
+      "SERIAL": "رقم الكارت",
+      "BRANCH": "الفرع",
+      "FNAME": "الاسم الاول",
+      "LNAME": "الاسم الثاني",
+      "ENGNAME": "الاسم بالانجليزية",
+      "ARNAME": "الاسم بالعربي",
+      "COMPANY": "الشركة",
+      "ENGCOMPANY": "اسم الشركة بالانجليزية",
+      "ARCOMPANY": "اسم الشركة بالعربي",
+      "ENGJOB": "اسم الوظيفة بالانجليزية",
+      "ARJOB": "اسم الوظيفة بالعربي",
+      "PHONE": "الجوال",
+      "PHONE1": "الجوال1",
+      "PHONE2": "الجوال2",
+      "WHATSAPP": "الواتس",
+      "ENGDESCRIPTION": "الوصف بالانجليزية",
+      "ARDESCRIPTION": "الوصف بالعربي",
+      "WEBSITURL": "رابط الموقع الالكتروني",
+      "GOOGLEMAPURL": "رابط موقع  خرئط جوجل",
+      "TIKTOKURL":"رابط التيك توك",
+      "INSTAGRAMURL":"رابط الانستجرام",
+      "SNAPCHATURL":"رابط اسناب شات",
+      "CATALOGURL":"رابط الكتالوج",
+      "NFCURL": "ربط NFC",
+      "EMAIL": "البريد الالكتروني",
+      "EMPLOYEE": "الموظف",
+      "CARDDATE": "تاريخ الكارت",
+      "IMAGE": "الصورة",
+      "USERNAME": "اسم الدخول",
+      "PASSWORD": "كلمة المرور",
+      "COUNT": "العدد",
+      "PRICE":"السعر",
+      "NAME":"الاسم",
+      "PAYMENTTYPE":"نوع الدفع"
+   },
+   "HEADING": {
+      "HOMETITLE": "مرحبا في موقعنا الالكتروني",
+      "ADDCARDTITLE": "إنشاء بطاقة أعمال",
+      "ADDGCARDTITLE": "انشاء كارت التقيم علي جوجل",
+      "LOGINTITLE": "أهلاً بك مجدداً في تطبيق البطاقات الذكية",
+      "WEBSITEBRAND":"الكروت الذكية",
+      "SAVECONNECTSUCCESSFULL":"تم حفظ جهة الاتصال بنجاح",
+      "SAVECONNECTFAILED":"لم يتم حفظ جهة الاتصال.",
+      "DELETECONFIRM":"هل انت متاكد انك تريد الحذف?"
+   },
+     "PAYMENTTYPE":{
+      "CASH":"كاش",
+      "CARD":"بطاقة",
+      "TRANSFER":"تحويل"
+   },
+   "ALERTS": {
+      "ONLYJPGPNG":"يمكنك فقط رفع صور بصيغة JPG/PNG!",
+      "IMAGESIZE2M":"حجم الصورة يجب أن يكون أقل من 2 ميجا بايت!",
+      "SUCCESS_ADD":"تم إنشاء الكارت بنجاح",
+       "SUCCESS_UPDATE":"تم تعديل الكارت بنجاح"
+   },
+   "TABLE": {
+      "ID": "م",
+      "ALL": "الكل",
+      "ACTION": "الاجراءات",
+      "TOTALCOUNT":"إجمالي العدد",
+      "TOTALAMOUNT":"إجمالي العدد"
+   }
+}
